@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.astro/
+.cache/
+*.log
+.DS_Store
+
+# Secrets: registry tokens and env files never go in this public repo
+.npmrc
+.env
+.env.*
+!.env.example
